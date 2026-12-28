@@ -14,7 +14,6 @@ const Nav = () => {
            <a className="button" href="/" aria-current="page" >Home</a>
            <NavLink className="nav-link active" to="/About">About</NavLink>
            <NavLink className="nav-link active" to="/ProjectsPage">Project</NavLink>
-           <NavLink className="nav-link active" to="/Community">Community</NavLink>
            <NavLink className="nav-link active" to="/Contact">Contact</NavLink>
            
         </nav>
